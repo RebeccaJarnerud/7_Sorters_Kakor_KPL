@@ -1,0 +1,297 @@
+/* CSS-Neutral färgpalett för en tidlös lugn look */
+        :root {
+            color-scheme: light;
+            --ink: #59432c;
+            --paper: #faf4e5;
+            --backdrop: #c7c3b0;
+        }
+        /* AI-genererad bild */
+        body {
+        
+            background: var(--backdrop) url("assets/cookie-pattern-background.webp") center center / cover no-repeat fixed;
+            color: var(--ink);
+            font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+        }
+        a {
+            color: inherit;
+        }
+        .recipe-card {
+            position: relative;
+            padding: 48px;
+        }
+        main>section:first-of-type,
+        .recipe {
+            position: relative;
+            z-index: 0;
+            background-color: var(--paper);
+            border-radius: 16px;
+            overflow: visible;
+        }
+        /* CSS-Vågig ram för att pappers-sektionen ska likna en kaka */
+        main>section:first-of-type::before,
+        .recipe::before {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            inset: -18px;
+            border-radius: 16px;
+            background:
+            radial-gradient(circle at 50% 100%, var(--paper) 0 20px, transparent 20.5px) 0 0 / 40px 26px repeat-x,
+            radial-gradient(circle at 50% 0, var(--paper) 0 20px, transparent 20.5px) 0 100% / 40px 26px repeat-x,
+            radial-gradient(circle at 100% 50%, var(--paper) 0 20px, transparent 20.5px) 0 0 / 26px 40px repeat-y,
+            radial-gradient(circle at 0 50%, var(--paper) 0 20px, transparent 20.5px) 100% 0 / 26px 40px repeat-y;
+            pointer-events: none;
+        }
+        main>section:first-of-type {
+            padding: 48px 120px;
+            text-align: center;
+        }
+        .recipe {
+            padding: 48px 120px;
+        }
+        main {
+            display: grid;
+            gap: 48px;
+            width: min(900px, 100%);
+            margin: 0 auto;
+        }
+        main>section:last-of-type {
+            display: grid;
+            gap: 48px;
+            padding-bottom: 48px;
+        }
+        main>section:first-of-type> :not(.cookie-photo-frame),
+        .recipe> :not(.recipe-photo-frame) {
+            margin-left: 40px;
+        }
+        .recipe ul,
+        .recipe ol {
+            padding-left: 0;
+            list-style-position: inside;
+        }
+        .recipe-photo-frame {
+            display: flex;
+            justify-content: center;
+        }
+        .recipe-ingredients {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+        }
+        #finska-pinnar .recipe-ingredients,
+        #schackrutor .recipe-ingredients {
+            box-sizing: border-box;
+            justify-content: flex-start;
+        }
+        .site-header {
+            position: absolute;
+            z-index: 2;
+            top: 72px;
+            left: 172px;
+            display: flex;
+            align-items: center;
+            min-height: 2.5rem;
+        }
+        .menu {
+            position: relative;
+        }
+        .menu summary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.55rem;
+            font-size: 0.95rem;
+            list-style: none;
+            cursor: pointer;
+        }
+        .menu summary::-webkit-details-marker {
+            display: none;
+        }
+        .menu summary svg {
+            width: 2.5rem;
+            height: 2.5rem;
+            overflow: visible;
+        }
+        img {
+            border-radius: 10px;
+        }
+        .cloche-lid {
+            transform-box: view-box;
+            transform-origin: 25px 19px;
+            transition: transform 300ms ease;
+        }
+        .menu[open] .cloche-lid {
+            transform: translate(2px, -2px) rotate(35deg);
+        }
+        .menu-list {
+            position: absolute;
+            z-index: 1;
+            top: calc(100% + 0.65rem);
+            left: 0;
+            display: grid;
+            min-width: 210px;
+            margin: 0;
+            padding: 0.45rem;
+            background-color: var(--paper);
+            border: 1px solid #ede3ce;
+            border-radius: 8px;
+            box-shadow: 0 8px 24px rgb(87 67 49 / 13%);
+            list-style: none;
+        }
+        .menu-list a {
+            display: block;
+            padding: 0.6rem 0.75rem;
+            border-radius: 5px;
+            text-decoration: none;
+        }
+        .menu-list a:hover,
+        .menu-list a:focus-visible {
+            background-color: #ede3ce;
+        }
+        /* CSS-Meny ikon ser ut som ett kakfat */
+
+/* TYPOGRAFIA
+   Rubriknivåer och brödtext får en tydlig hierarki och god läsbarhet. */
+h1,
+h2,
+h3 {
+    color: var(--ink);
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 700;
+}
+
+h1 {
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    line-height: 1.15;
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+}
+
+h2 {
+    font-size: clamp(1.65rem, 4vw, 2.1rem);
+    line-height: 1.2;
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+
+h3 {
+    font-size: 1.2rem;
+    line-height: 1.35;
+    margin-top: 1.5rem;
+    margin-bottom: 0.6rem;
+}
+
+p,
+li {
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+p {
+    max-width: 68ch;
+}
+
+/* NAVIGERING
+   Den ljusa menyyta och mörkare texten gör att ordet MENY syns tydligare
+   mot den gråbeige sidbakgrunden. Fokusmarkeringen hjälper tangentbordsanvändare. */
+.menu summary {
+    color: #3f2d1d;
+    background-color: var(--paper);
+    border: 1px solid #8a7355;
+    border-radius: 8px;
+    padding: 0.45rem 0.7rem;
+    font-weight: 700;
+}
+
+.menu summary:hover {
+    background-color: #ede3ce;
+}
+
+.menu summary:focus-visible,
+.menu-list a:focus-visible,
+a:focus-visible {
+    outline: 3px solid #3f2d1d;
+    outline-offset: 3px;
+}
+
+/* LÄNKAR
+   Länkar i löptext och receptkort får ett tydligt grundläge och hovringsläge. */
+.recipe a {
+    color: #51391f;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+}
+
+.recipe a:hover {
+    color: #2f2115;
+    text-decoration-thickness: 2px;
+}
+
+/* BILDER
+   Bilderna hålls inom sin behållare och behåller sina proportioner. */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* RESPONSIV LAYOUT
+   Anpassar sidans marginaler och receptkort för mindre skärmar. */
+@media (max-width: 700px) {
+    .recipe-card {
+        padding: 24px;
+    }
+
+    .site-header {
+        top: 24px;
+        left: 24px;
+    }
+
+    main {
+        width: 100%;
+        gap: 32px;
+        margin-top: 64px;
+    }
+
+    main > section:first-of-type,
+    .recipe {
+        padding: 32px 28px;
+    }
+
+    main > section:first-of-type > :not(.cookie-photo-frame),
+    .recipe > :not(.recipe-photo-frame) {
+        margin-left: 0;
+    }
+
+    main > section:last-of-type {
+        gap: 32px;
+    }
+}
+
+@media (max-width: 420px) {
+    .recipe-card {
+        padding: 16px;
+    }
+
+    main > section:first-of-type,
+    .recipe {
+        padding: 26px 20px;
+    }
+
+    .recipe ul,
+    .recipe ol {
+        padding-left: 1.2rem;
+        list-style-position: outside;
+    }
+}
+
+/* Respekterar användare som valt att minska rörelser i operativsystemet. */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="sv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+     content="Sju klassiska svenska kakrecept med ingredienser och tydliga steg-för-steg-instruktioner.">
+    <title>Sju sorters kakor</title>
+    <!-- Extern stilmall: all sidans visuella utformning finns i style.css. -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Yttre behållare som håller ihop sidans innehåll och ger plats åt menyn. -->
+    <div class="recipe-card">
+        <!-- Sidhuvud med en utfällbar navigeringsmeny till de sju recepten. -->
+        <header class="site-header">
+            <details class="menu" id="recipe-menu">
+                <summary aria-label="Visa eller dölj recepten">
+                    <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                        <path d="M8 28h16M13 25h6M11 22h10M4 19h24" stroke="currentColor" stroke-width="1.8"
+                            stroke-linecap="round" />
+                        <g class="cloche-lid">
+                            <path d="M7 18c0-6.8 3.8-11 9-11s9 4.2 9 11H7Z" fill="#faf4e5" stroke="currentColor"
+                                stroke-width="1.8" stroke-linejoin="round" />
+                            <path d="M14 6a2 2 0 1 1 4 0" stroke="currentColor" stroke-width="1.8"
+                                stroke-linecap="round" />
+                        </g>
+                    </svg>
+                    <span>MENY</span>
+                </summary>
+                <nav aria-label="Recept">
+                    <ul class="menu-list">
+                        <li><a href="#drommar">Drömmar</a></li>
+                        <li><a href="#finska-pinnar">Finska Pinnar</a></li>
+                        <li><a href="#hallongrottor">Hallongrottor</a></li>
+                        <li><a href="#kolasnittar">Kolasnittar</a></li>
+                        <li><a href="#schackrutor">Schackrutor</a></li>
+                        <li><a href="#sockerkringlor">Sockerkringlor</a></li>
+                        <li><a href="#kokostoppar">Kokostoppar</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </header>
+        <!-- Huvudinnehåll: först en introduktion, därefter sidans recept. -->
+        <main>
+            <!-- Introduktion till traditionen och en inledande bild. -->
+            <section aria-labelledby="page-title">
+                <h1 id="page-title">Sju sorters kakor</h1>
+                <p>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    Att bjuda på sju sorters kakor är en klassisk svensk fikatradition och syftar på det minsta antalet
+                    kaksorter som etiketten tidigare föreskrev att kakfatet ska innehålla. Tanken är att erbjuda ett
+                    varierat urval av småkakor så att det finns något för olika smaker: spröda, mjuka, chokladiga,
+                    kryddiga
+                    och fruktiga kakor. Utöver småkakorna serveras även vetebröd och tårta. Traditionen förknippas ofta
+                    med
+                    kafferep och högtider men passar lika bra till vardagsfika eller kalas och har funnits sedan
+                    1800-talet.
+                </p>
+                <!--  //Bild  från pexels -->
+                  <figure class="cookie-photo-frame">
+                    <img src="assets/cookie-photo.jpg" alt="Ett fat med nybakade småkakor" width="400" height="300"
+                        decoding="async">
+                </figure>
+                <p>
+                    På den här sidan finns recept på sju småkakor att prova på!
+                </p>
+            </section>
+            <!-- Samlad sektion med de sju recepten. Varje article är ett eget receptkort. -->
+            <section aria-label="Sju kakrecept">
+                <!-- Varje receptartikel innehåller beskrivning, bild, ingredienser och instruktioner. -->
+                <article class="recipe" id="drommar" aria-labelledby="drommar-title">
+                    <h2 id="drommar-title">Drömmar</h2>
+                    <p>Drömmar är mycket spröda småkakor med mild vaniljsmak som är lätta att baka. Hjorthornssalt gör
+                        att
+                        kakorna får sin karakteristiskt porösa och ljuvligt frasiga konsistens.</p>
+                    <!--  //Bild  från pexels -->
+                        <figure class="recipe-photo-frame">
+                        <img src="assets/drommar-photo.jpg" alt="Drömmar, spröda småkakor med vaniljsmak" width="300"
+                            height="300" loading="lazy" decoding="async">
+                    </figure>
+                    <h3>Ingredienser (ca 40–45 st)</h3>
+                    <ul>
+                        <li>100 g smör</li>
+                        <li>3 dl strösocker</li>
+                        <li>1 dl rapsolja</li>
+                        <li>2 tsk vaniljsocker</li>
+                        <li>1 tsk hjorthornssalt</li>
+                        <li>4 dl vetemjöl</li>
+                    </ul>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 150 °C.</li>
+                        <li>Rör smör och socker mjukt.</li>
+                        <li>Tillsätt oljan, lite i taget, under vispning.</li>
+                        <li>Blanda vaniljsocker och hjorthornssalt med lite av mjölet och rör ned blandningen i smeten.
+                            Tillsätt sedan resten av mjölet.</li>
+                        <li>Rulla små bollar av degen och lägg dem på plåtar med bakplåtspapper.</li>
+                        <li>Grädda mitt i ugnen i cirka 15–20 minuter och låt kallna på plåten.</li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+               <!-- //AI-genererad bild--> 
+                <article class="recipe" id="finska-pinnar" aria-labelledby="finska-pinnar-title">
+                    <h2 id="finska-pinnar-title">Finska Pinnar</h2>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    <p>Finska pinnar är spröda mördegskakor med mandel och pärlsocker på toppen. Trots namnet är de en
+                        välkänd klassiker på svenska kakfat.</p>
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/finska-pinnar-photo.jpg" alt="Finska pinnar med mandel och pärlsocker" width="300"
+                            height="300" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="recipe-ingredients">
+                        <div>
+                            <h3>Ingredienser (ca 60 st)</h3>
+                            <ul>
+                                <li>200 g smör</li>
+                                <li>1 dl strösocker</li>
+                                <li>4,5 dl vetemjöl</li>
+                                <li>1 tsk vaniljsocker</li>
+                                <li>1 dl mandelmjöl</li>
+                                <li>1 äggvita</li>
+                            </ul>
+                            <h3>Garnering</h3>
+                            <ul>
+                                <li>Ca 1 dl hackad sötmandel</li>
+                                <li>2 msk pärlsocker</li>
+                            </ul>
+                        </div>
+                        <!--  //Bild  från pexels -->
+                        <img src="assets/finska-pinnar-ingredients.jpg" alt="Skål med sötmandel" width="120" height="120"
+                            loading="lazy" decoding="async">
+                    </div>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 175 °C.</li>
+                        <li>Blanda mandel, mjöl och socker och arbeta ihop med tärnat smör till en deg. Låt vila i
+                            kylskåp
+                            ca 30 minuter.</li>
+                        <li>Dela degen i 8 delar och rulla varje del till en 30 cm lång längd.</li>
+                        <li>Lägg längderna på en plåt med bakplåtspapper. Vispa upp äggvitan lätt och pensla längderna.
+                        </li>
+                        <li>Strö över hackad mandel och pärlsocker och dela längderna i ca 4 cm långa bitar. Sära
+                            bitarna
+                            lite så att de inte fastnar i varandra.</li>
+                        <li>Grädda mitt i ugnen i cirka 10–12 minuter.</li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+
+                <article class="recipe" id="hallongrottor" aria-labelledby="hallongrottor-title">
+                    <h2 id="hallongrottor-title">Hallongrottor</h2>
+                    <p>Hallongrottor är mördegskakor med en liten grop fylld med ljuvlig hallonsylt. De är både enkla
+                        att
+                        baka och uppskattade på kakfatet.</p>
+                   <!-- //AI-genererad bild-->
+                    <figure class="recipe-photo-frame">
+                        <img src="assets/hallongrottor-photo.jpg" alt="Hallongrottor med hallonsylt" width="300" height="300"
+                            loading="lazy" decoding="async">  
+                    </figure>
+                    <h3>Ingredienser (ca 20–24 st)</h3>
+                    <ul>
+                        <li>200 g smör eller margarin</li>
+                        <li>1 dl strösocker</li>
+                        <li>2 tsk vaniljsocker</li>
+                        <li>4,5 dl vetemjöl</li>
+                        <li>1 tsk bakpulver</li>
+                        <li>1 dl fast hallonsylt</li>
+                    </ul>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 200 °C.</li>
+                        <li>Arbeta snabbt ihop smör, socker, vaniljsocker, vetemjöl och bakpulver till en deg. Gärna i
+                            matberedare.</li>
+                        <li>Rulla degen till små bollar och lägg dem i små kakformar ca 5 cm i diameter.</li>
+                        <li>Gör en grop i varje kaka med ett finger eller skaftet på en sked.</li>
+                        <li>Fyll groparna med hallonsylt.</li>
+                        <li>Grädda i cirka 12–15 minuter och låt sedan svalna på galler.</li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+
+                <article class="recipe" id="kolasnittar" aria-labelledby="kolasnittar-title">
+                    <h2 id="kolasnittar-title">Kolasnittar</h2>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    <p>Kolasnittar är avlånga, lite sega småkakor med smak av sirap och vanilj. De skärs i sneda bitar
+                        direkt när de kommer ut ur ugnen.</p>
+                    <!-- //AI-genererad bild-->
+                     <figure class="recipe-photo-frame">
+                        <img src="assets/kolasnittar-photo.jpg" alt="Kolasnittar serverade på ett kakfat" width="300"
+                            height="300" loading="lazy" decoding="async">
+                    </figure>
+                    <h3>Ingredienser (ca 30 st)</h3>
+                    <ul>
+                        <li>100 g smör</li>
+                        <li>1 dl strösocker</li>
+                        <li>2 msk mörk sirap</li>
+                        <li>2,5 dl vetemjöl</li>
+                        <li>1 tsk bakpulver</li>
+                        <li>1 tsk vaniljsocker</li>
+                    </ul>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 175 °C.</li>
+                        <li>Rör smör, socker och sirap mjukt.</li>
+                        <li>Blanda vetemjöl, bakpulver och vaniljsocker. Arbeta sedan ihop med smörsmeten till en deg.
+                        </li>
+                        <li>Dela degen i två delar och rulla dem till längder, cirka 40 cm långa.</li>
+                        <li>Lägg längderna på en plåt med bakplåtspapper och platta till dem.</li>
+                        <li>Grädda mitt i ugnen cirka 12 minuter.</li>
+                        <li>Låt kakorna svalna något och skär längderna i sneda bitar medan de fortfarande är varma.
+                        </li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+
+                <article class="recipe" id="schackrutor" aria-labelledby="schackrutor-title">
+                    <h2 id="schackrutor-title">Schackrutor</h2>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    <p>Schackrutor är klassiska småkakor med ett dekorativt rutmönster av ljus och chokladsmakande
+                        mördeg.
+                        Kakorna blir spröda och ser mycket läckra ut på kakfatet. De imponerar med sitt utseende men är
+                        väldigt enkla att baka.</p>
+                    <!-- //AI-genererad bild-->
+                     <figure class="recipe-photo-frame">
+                        <img src="assets/schackrutor-photo.jpg" alt="Schackrutor med ljus och mörk deg" width="300"
+                            height="300" loading="lazy" decoding="async">
+                    </figure>
+                    <div class="recipe-ingredients">
+                        <div>
+                            <h3>Ingredienser (ca 50 st)</h3>
+                            <ul>
+                                <li>200 g osaltat smör</li>
+                                <li>1 dl strösocker</li>
+                                <li>4,5 dl vetemjöl</li>
+                            </ul>
+                            <h4>Ljus deg</h4>
+                            <ul>
+                                <li>2 tsk vaniljsocker</li>
+                            </ul>
+                            <h4>Mörk deg</h4>
+                            <ul>
+                                <li>2 msk kakao</li>
+                            </ul>
+                        </div>
+                        <!--  //Bild  från pexels -->
+                        <img src="assets/schackrutor-ingredients.jpg" alt="Ljus och mörk deg till schackrutor" width="120"
+                            height="120" loading="lazy" decoding="async">
+                    </div>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Ta fram smöret så att det hinner bli rumsvarmt.</li>
+                        <li>Vispa ihop smör och socker till en jämn smet.</li>
+                        <li>Tillsätt vetemjöl, lite i taget, och fortsätt röra tills det blir stora smulor.</li>
+                        <li>Dela degen i två lika stora delar. Arbeta in kakaon i den ena delen och vaniljsocker i den
+                            andra
+                            så att du får en ljus och en mörk deg.</li>
+                        <li>Dela degarna i två delar så du får två ljusa och två mörka delar.</li>
+                        <li>Rulla ut till längder och tryck till dem mot bakbordet så längderna får platta kanter. Lägg
+                            dem
+                            tätt ihop, med två ovanpå de andra så de bildar ett litet schackmönster.</li>
+                        <li>Låt vila i kylen 1–2 timmar.</li>
+                        <li>Sätt ugnen på 200 °C. Ta fram längden och skär ca 3–4 mm tjocka skivor.</li>
+                        <li>Lägg kakorna på en plåt med bakplåtspapper och grädda mitt i ugnen i ca 8–10 minuter.</li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+
+                <article class="recipe" id="sockerkringlor" aria-labelledby="sockerkringlor-title">
+                    <h2 id="sockerkringlor-title">Sockerkringlor</h2>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    <p>Sockerkringlor är ett fikabröd gjort på en vetedeg som blir luftig och mjuk. Efter gräddning
+                        penslas
+                        de med mjölk eller vatten och garneras med pärlsocker.</p>
+                    <!-- //AI-genererad bild-->
+                     <figure class="recipe-photo-frame">
+                        <img src="assets/sockerkringlor-photo.jpg" alt="Frasiga sockerkringlor med pärlsocker" width="300"
+                            height="300" loading="lazy" decoding="async">
+                    </figure>
+                    <h3>Ingredienser (ca 20 st)</h3>
+                    <ul>
+                        <li>3½ dl vetemjöl</li>
+                        <li>½ dl strösocker</li>
+                        <li>1 tsk vaniljsocker</li>
+                        <li>150 g mjukt smör</li>
+                        <li>½ dl vispgrädde</li>
+                    </ul>
+                    <h3>Pensling och garnering</h3>
+                    <ul>
+                        <li>Mjölk eller vatten</li>
+                        <li>Pärlsocker</li>
+                    </ul>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Blanda det mesta av mjölet (lite sparas till utbakningen) med socker och vanilj. Finfördela
+                            smöret i blandningen. Tillsätt grädden och blanda samman till en smidig deg.</li>
+                        <li>Ställ in i kylen ca 30 minuter.</li>
+                        <li>Rulla ut degen till lillfingertjocka längder. Skär i bitar, ca 18 cm långa. Forma till
+                            kringlor
+                            och lägg dem på plåt med bakplåtspapper.</li>
+                        <li>Pensla kringlorna med mjölk eller vatten och strö på pärlsocker.</li>
+                        <li>Grädda mitt i ugnen i 200 °C, ca 12 minuter, och låt sedan svalna på galler.</li>
+                    </ol>
+                    <a href="#recipe-menu">Tillbaka till menyn</a>
+                </article>
+
+                <article class="recipe" id="kokostoppar" aria-labelledby="kokostoppar-title">
+                    <h2 id="kokostoppar-title">Kokostoppar</h2>
+                    <!-- //Texterna är en kombination av recept hittade på Ica.se, wikipedia, via chatGPT och egen redigering/ -->
+                    <p>Kokostoppar är saftiga småkakor med riven kokos. De kan smaksättas med lime och toppas med mörk
+                        choklad.</p>
+                <!-- //AI-genererad bild--> 
+                 <figure class="recipe-photo-frame">
+                        <img src="assets/kokostoppar-photo.jpg" alt="Kokostoppar med riven kokos" width="300" height="300"
+                            loading="lazy" decoding="async">
+                    </figure>
+                    <h3>Ingredienser (ca 25 st)</h3>
+                    <ul>
+                        <li>50 g smör</li>
+                        <li>2 ägg</li>
+                        <li>2 dl socker</li>
+                        <li>200 g riven kokos</li>
+                    </ul>
+                    <h3>Eventuell smaksättning</h3>
+                    <ul>
+                        <li>1 lime (finrivet skal)</li>
+                        <li>50 g mörk choklad</li>
+                    </ul>
+                    <h3>Gör så här</h3>
+                    <ol>
+                        <li>Sätt ugnen på 200 °C.</li>
+                        <li>Förbered en ugnsplåt med bakplåtspapper.</li>
+                        <li>Smält smöret i en kastrull.</li>
+                        <li>Rör samman alla ingredienser i en stor bunke, vispa inte.</li>
+                        <li>Låt smeten svälla i 10 minuter.</li>
+                        <li>Klicka ut små toppar på bakplåtspappret med hjälp av två teskedar, eller forma små toppar
+                            med
+                            händerna och ställ på plåten.</li>
+                        <li>Grädda mitt i ugnen i 12 minuter tills kokostopparna fått fin färg.</li>
+                    </ol>
+                    <h3>Tips</h3>
+                    <p>Blanda ner finrivet skal från lime i smeten. Smält mörk choklad och ringla över topparna när de
+                        har
+                        svalnat. Låt stelna i kylen.</p>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>
